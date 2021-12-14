@@ -23,3 +23,4 @@
 23. Domino Data Lab - https://boards.greenhouse.io/dominodatalab/jobs/2588484
 24. Dremio - https://www.dremio.com/careers/job/?gh_jid=4740841003
 25. Fictiv - https://www.fictiv.com/careers#5591984002
+26. Figma - https://boards.greenhouse.io/figma/jobs/4214913004
