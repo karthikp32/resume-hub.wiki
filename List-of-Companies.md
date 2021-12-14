@@ -42,3 +42,9 @@
 42. Kong - https://jobs.lever.co/kong/1f5e6f5e-045f-4c2b-948b-2d9f8d5f4d67
 43. LaunchDarkly - https://boards.greenhouse.io/launchdarkly/jobs/4343918003
 44. Markforged - https://boards.greenhouse.io/markforged/jobs/4134755004
+45. Modsy - https://jobs.lever.co/modsy/651f8c02-bbbb-492e-83ec-10c9344c0df3
+46. mParticle - https://www.mparticle.com/careers/?gh_jid=3138095
+47. Narvar - https://boards.greenhouse.io/narvar/jobs/2239933
+48. Newsela - https://boards.greenhouse.io/newsela/jobs/3585006
+49. Next Insurance - https://www.nextinsurance.com/careers/?gh_jid=4747500003
+50. Nextdoor - https://about.nextdoor.com/careers-list/?gh_jid=3343170
